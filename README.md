@@ -1,4 +1,4 @@
-## Wasap 👋
+## Wasap
 
 Software engineer building products at the intersection of data and visualization — from interactive schema explorers to agent-based simulations.
 
